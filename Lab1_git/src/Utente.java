@@ -74,6 +74,10 @@ public class Utente {
 		return "Utente [getIdade()=" + getIdade() + ", getAltura()=" + getAltura() + ", getPeso()=" + getPeso() + "]";
 	}
 	
-
+	public int calcularIMC(int peso, int altura) {
+		int imc = peso/(altura*altura);
+		System.out.println("O IMC é: " + imc);
+		return imc;
+	}
 	
 }
