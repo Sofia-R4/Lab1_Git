@@ -1,10 +1,6 @@
 /**
  * 
  */
-
-/**
- * 
- */
 public class Utente {
 	private String nome;
 	private String genero;
@@ -80,4 +76,8 @@ public class Utente {
 		return imc;
 	}
 	
+	public void imprimirIMC() {
+		int imc = 1;
+		System.out.println("o IMC é: " + imc);
+	}
 }
