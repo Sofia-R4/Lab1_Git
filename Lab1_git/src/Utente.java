@@ -77,7 +77,7 @@ public class Utente {
 	}
 	
 	public void imprimirIMC() {
-		int imc = 1;
+		int imc = 2;
 		System.out.println("o IMC é: " + imc);
 	}
 }
